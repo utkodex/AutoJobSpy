@@ -1,12 +1,11 @@
 beautifulsoup4==4.14.3
 gspread==6.2.1
 gspread_dataframe==4.0.0
-markdownify==0.13.1
+markdownify>=1.1.0
 numpy==1.26.3
-pandas<3.0.0,>=2.1.0
+pandas<3.0.0,>=2.1.2
 pydantic==2.13.3
 regex==2024.11.6
 Requests==2.33.1
-tls_client==1.0.1
+curl_cffi>=0.16.2
 urllib3==2.6.3
-python-jobspy==1.1.82
